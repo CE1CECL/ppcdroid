@@ -61,7 +61,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk ${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}/${{ github.repository }} ppcdroid-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk https://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} ppcdroid-trunk
           cd ppcdroid-trunk
           sudo rm -rf ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs.tar.gz
           sudo git add -Avf
