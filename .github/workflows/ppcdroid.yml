@@ -45,8 +45,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-ppcdroid.sh
           echo "make -j4 droid" | sudo tee -a build-ppcdroid.sh
           sudo chmod 0777 build-ppcdroid.sh
-          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}/${{ github.repository_owner }}/JDK ppcdroid-javadk
-          sudo git clone --depth=1 --single-branch --branch=gingerbread-ppc http://${{ github.server_url }}/${{ github.repository }} ppcdroid-gingerbread-ppc
+          sudo git clone --depth=1 --single-branch ${{ github.server_url }}/${{ github.repository_owner }}/JDK ppcdroid-javadk
+          sudo git clone --depth=1 --single-branch --branch=gingerbread-ppc ${{ github.server_url }}/${{ github.repository }} ppcdroid-gingerbread-ppc
           cd ppcdroid-gingerbread-ppc
           sudo rm -rf .git
           sudo chroot .. ../build-ppcdroid.sh $(basename $(pwd)) full_powerpc-userdebug
@@ -61,7 +61,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}/${{ github.repository }} ppcdroid-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk ${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}/${{ github.repository }} ppcdroid-trunk
           cd ppcdroid-trunk
           sudo rm -rf ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs.tar.gz
           sudo git add -Avf
