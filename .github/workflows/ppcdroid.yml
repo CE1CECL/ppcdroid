@@ -1,5 +1,5 @@
 name: ppcdroid
-on: [workflow_dispatch, push]
+on: [workflow_dispatch]
 jobs:
   ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs:
     runs-on: ubuntu-latest
@@ -61,6 +61,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/ppcdroid ppcdroid-trunk
+          cd ppcdroid-trunk
+          sudo rm -rf ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf ppcdroid-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
