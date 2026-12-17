@@ -30,7 +30,7 @@ TARGET_STRIP_COMMAND = $(TARGET_STRIP) --strip-debug $< -o $@
 TARGET_NO_UNDEFINED_LDFLAGS := -Wl,--allow-shlib-undefined -Wl,--bss-plt
 
 TARGET_GLOBAL_CFLAGS += \
-			-O2 \
+			-Os \
 			-mregnames \
 			-fomit-frame-pointer\
 			-fstrict-aliasing \
