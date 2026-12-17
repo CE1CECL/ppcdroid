@@ -70,7 +70,7 @@ jobs:
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs"
           sudo git push -f origin HEAD:refs/heads/trunk
           cd ..
-          rm -rf ppcdroid-trunk
+          sudo rm -rf ppcdroid-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
