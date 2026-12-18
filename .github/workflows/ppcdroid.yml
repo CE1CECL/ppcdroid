@@ -68,7 +68,7 @@ jobs:
           sudo cp -rfna /ppcdroid-gingerbread-ppc-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf ppcdroid-trunk
       - name: upload
@@ -143,7 +143,7 @@ jobs:
           sudo cp -rfna /ppcdroid-gingerbread-ppc-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf ppcdroid-trunk
       - name: upload
@@ -218,7 +218,7 @@ jobs:
           sudo cp -rfna /ppcdroid-gingerbread-ppc-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf ppcdroid-trunk
       - name: upload
@@ -293,7 +293,7 @@ jobs:
           sudo cp -rfna /ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_powerpc-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf ppcdroid-trunk
       - name: upload
@@ -368,7 +368,7 @@ jobs:
           sudo cp -rfna /ppcdroid-gingerbread-ppc-full_wii-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "ppcdroid-gingerbread-ppc-full_wii-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf ppcdroid-trunk
       - name: upload
