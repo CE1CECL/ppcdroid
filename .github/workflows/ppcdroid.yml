@@ -350,9 +350,9 @@ jobs:
           cd ppcdroid-gingerbread-ppc
           sudo rm -rf .git
           sudo chroot .. ../build-ppcdroid.sh $(basename $(pwd)) full_wii-userdebug
-          sudo cp -rfna out/target/product/generic_wii/root out/target/product/generic_wii/toor
-          sudo cp -rfna out/target/product/generic_wii/system out/target/product/generic_wii/toor/
-          sudo tar -zcvf /ppcdroid-gingerbread-ppc-full_wii-userdebug-rootfs.tar.gz -C out/target/product/generic_wii/toor/ ./
+          sudo cp -rfna out/target/product/wii/root out/target/product/wii/toor
+          sudo cp -rfna out/target/product/wii/system out/target/product/wii/toor/
+          sudo tar -zcvf /ppcdroid-gingerbread-ppc-full_wii-userdebug-rootfs.tar.gz -C out/target/product/wii/toor/ ./
           sudo rm -rf out
           cd ..
           sudo rm -rf ppcdroid-gingerbread-ppc
